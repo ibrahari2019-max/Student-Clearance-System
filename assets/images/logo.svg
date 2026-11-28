@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100">
+  <defs>
+    <linearGradient id="shieldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0A2540" />
+      <stop offset="100%" stop-color="#1E40AF" />
+    </linearGradient>
+    <linearGradient id="goldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F59E0B" />
+      <stop offset="100%" stop-color="#D97706" />
+    </linearGradient>
+  </defs>
+  <!-- Outer Shield -->
+  <path d="M50 4 C72 4 90 14 90 34 C90 62 50 94 50 94 C50 94 10 62 10 34 C10 14 28 4 50 4 Z" fill="url(#shieldGrad)" stroke="#F59E0B" stroke-width="2.5" />
+  <!-- Inner Border Line -->
+  <path d="M50 9 C68 9 84 18 84 35 C84 59 50 87 50 87 C50 87 16 59 16 35 C16 18 32 9 50 9 Z" fill="none" stroke="rgba(255,255,255,0.25)" stroke-width="1.2" />
+  <!-- Leather Hide Symbol / Emblem Center -->
+  <path d="M42 26 C45 28 55 28 58 26 C64 30 68 32 64 40 C62 44 65 48 67 52 C63 56 62 60 60 66 C55 64 45 64 40 66 C38 60 37 56 33 52 C35 48 38 44 36 40 C32 32 36 30 42 26 Z" fill="url(#goldGrad)" opacity="0.95" />
+  <!-- Science Flask & Book Overlay -->
+  <!-- Open Book -->
+  <path d="M50 50 C44 46 36 47 32 49 L32 63 C36 61 44 60 50 64 C56 60 64 61 68 63 L68 49 C64 47 56 46 50 50 Z" fill="#FFFFFF" opacity="0.95" />
+  <line x1="50" y1="50" x2="50" y2="64" stroke="#0A2540" stroke-width="1.5" />
+  <!-- Science Flask -->
+  <path d="M48 32 L52 32 L52 38 L56 44 C57 46 55 48 53 48 L47 48 C45 48 43 46 44 44 L48 38 Z" fill="#FFFFFF" opacity="0.9" />
+  <circle cx="50" cy="43" r="1.5" fill="#1E40AF" />
+  <!-- Laurel wreath / Stars -->
+  <polygon points="50,15 52,20 57,20 53,23 55,28 50,25 45,28 47,23 43,20 48,20" fill="#FCD34D" />
+  <text x="50" y="78" font-family="system-ui, -apple-system, sans-serif" font-size="7" font-weight="800" fill="#F3F4F6" text-anchor="middle" letter-spacing="1">NILEST</text>
+  <text x="50" y="84" font-family="system-ui, -apple-system, sans-serif" font-size="4" font-weight="600" fill="#FCD34D" text-anchor="middle">ZARIA - EST. 1964</text>
+</svg>

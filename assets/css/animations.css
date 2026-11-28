@@ -1,0 +1,117 @@
+/**
+ * NILEST Student's Clearance & Result Processing System
+ * Pure CSS Keyframe Animations & Transitions
+ */
+
+/* Keyframe Definitions */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(16px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fadeInDown {
+  from {
+    opacity: 0;
+    transform: translateY(-16px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes modalEnter {
+  0% {
+    opacity: 0;
+    transform: scale(0.94) translateY(12px);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1) translateY(0);
+  }
+}
+
+@keyframes spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes pulseGlow {
+  0%, 100% {
+    box-shadow: 0 0 0 0 rgba(37, 99, 235, 0.4);
+  }
+  50% {
+    box-shadow: 0 0 0 8px rgba(37, 99, 235, 0);
+  }
+}
+
+/* Entrance utility classes */
+.animate-fade-in {
+  animation: fadeIn 0.35s ease forwards;
+}
+
+.animate-fade-up {
+  animation: fadeInUp 0.4s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.animate-fade-down {
+  animation: fadeInDown 0.4s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+/* Staggered entrance for metric cards */
+.metrics-grid > .metric-card:nth-child(1) { animation: fadeInUp 0.35s 0.05s ease forwards; }
+.metrics-grid > .metric-card:nth-child(2) { animation: fadeInUp 0.35s 0.10s ease forwards; }
+.metrics-grid > .metric-card:nth-child(3) { animation: fadeInUp 0.35s 0.15s ease forwards; }
+.metrics-grid > .metric-card:nth-child(4) { animation: fadeInUp 0.35s 0.20s ease forwards; }
+.metrics-grid > .metric-card:nth-child(5) { animation: fadeInUp 0.35s 0.25s ease forwards; }
+.metrics-grid > .metric-card:nth-child(6) { animation: fadeInUp 0.35s 0.30s ease forwards; }
+.metrics-grid > .metric-card:nth-child(7) { animation: fadeInUp 0.35s 0.35s ease forwards; }
+.metrics-grid > .metric-card:nth-child(8) { animation: fadeInUp 0.35s 0.40s ease forwards; }
+
+/* Animated Spinner */
+.spinner {
+  width: 20px;
+  height: 20px;
+  border: 2px solid rgba(255, 255, 255, 0.3);
+  border-top-color: #FFFFFF;
+  border-radius: 50%;
+  animation: spin 0.7s linear infinite;
+  display: inline-block;
+  vertical-align: middle;
+}
+
+.spinner-primary {
+  border-color: rgba(37, 99, 235, 0.2);
+  border-top-color: var(--color-secondary);
+}
+
+/* Accessibility: Respect Reduced Motion Preference */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
